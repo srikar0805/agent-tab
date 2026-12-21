@@ -14,7 +14,7 @@ Supports **Claude Code**, **Codex CLI**, and **Gemini CLI**. You pick one active
 
 Token bills for AI coding agents are easy to lose track of — three CLIs, three dashboards, three accounts. `agent-tab` reads the on-disk session logs each agent already writes, computes today's cost locally, and shows it where you'll actually see it: above the prompt in Claude Code.
 
-No daemon, no database, no telemetry, no network calls. One short-lived CLI run per statusLine refresh.
+No daemon, no database, no telemetry. The only network request is a background download of model prices, which `--offline` turns off. One short-lived CLI run per statusLine refresh.
 
 ## Install
 
